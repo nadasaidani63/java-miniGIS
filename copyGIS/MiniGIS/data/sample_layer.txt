@@ -1,0 +1,6 @@
+# Sample MiniGIS layer (longitude,latitude in decimal degrees)
+LAYER;Demo
+POINT;F-0001;Well A;10.1700,36.8000
+LINE;F-0002;Main Road;10.1000,36.8000 10.2000,36.8000
+LINE;F-0003;Coastal Road;10.10,36.80 10.15,36.85 10.20,36.85
+POLYGON;F-0004;Parcel 12;10.10,36.80 10.11,36.80 10.11,36.81 10.10,36.81
